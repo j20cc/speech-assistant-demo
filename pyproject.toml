@@ -1,0 +1,15 @@
+[project]
+name = "voice-assistant"
+version = "0.1.0"
+description = "Azure ASR + OpenAI LLM + ElevenLabs TTS Voice Assistant"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "twilio",
+    "python-dotenv",
+    "openai",
+    "azure-cognitiveservices-speech",
+    "elevenlabs",
+    "audioop-lts",
+]
